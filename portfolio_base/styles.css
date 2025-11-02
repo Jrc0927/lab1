@@ -1,0 +1,88 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+}
+
+header, main, nav, footer {
+    text-align: center;
+}
+
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding-bottom: 4px;
+}
+
+nav a:hover {
+    color: #18bc9c;
+}
+
+nav a.active {
+    border-bottom: 3px solid #18bc9c;   /* highlight underline */
+    color: #18bc9c;                     /* highlight text */
+}
+
+
+main{
+    display:flex;
+    justify-content: center;
+}
+
+footer {
+    background: #35495e;
+    color: #ccc;        /* change to any color you want */
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.8em;   /* smaller text */
+}
+
+.footer-logo {
+    width: 120px;       /* adjust size */
+    margin-bottom: 10px;
+}
+
+table {
+    margin: 0px auto;
+}
+
+td{
+    padding-right: 10px;
+    font-size: 1.3em;
+}
+
+td strong{
+    color: orange;
+}
+
+#table-header {
+    background-color: #351a00;
+}
+
+.table-row {
+    background-color: #753900;
+}
+
+ul {
+    width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.hobby {
+    color: yellow;
+}
+
+.form-container {
+    display:flex;
+    justify-content: center;
+    padding: 20px 0;
+}
